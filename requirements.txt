@@ -1,0 +1,11 @@
+langchain
+langgraph
+langchain-groq
+langchain-community
+faiss-cpu
+sentence-transformers
+streamlit
+pypdf
+wikipedia
+python-dotenv
+requests
