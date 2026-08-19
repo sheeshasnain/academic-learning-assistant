@@ -298,6 +298,3 @@ Muhammad Shees Hasnain
 
 ---
 
-## License
-
-This project is developed for educational and academic purposes.
